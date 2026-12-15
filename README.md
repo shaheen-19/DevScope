@@ -2,41 +2,39 @@
 
 **Explore developers. Understand repositories. Discover public work.**
 
-DevScope is a web-based GitHub developer exploration platform that allows users to analyze public GitHub profiles, explore repositories, compare developers, and review repository information through an interactive dashboard.
+DevScope is a web-based platform designed to explore public GitHub developer profiles, analyze repositories, compare developers, and understand their public development activity through an interactive dashboard.
 
-It uses the GitHub REST API to retrieve publicly available developer information and presents it in an organized interface.
+It integrates the GitHub REST API to retrieve publicly available developer information and presents it in a structured and user-friendly interface.
 
 ---
 
 ## Project Preview
 
 ### Home Page
+A clean landing page where users can enter a GitHub username or profile URL to start exploring a developer profile.
+
 ![DevScope Home](screenshots/home.png)
 
 ### Developer Overview
+Displays developer profile information, public statistics, programming language distribution, and account details.
+
 ![Developer Overview](screenshots/developer-overview.png)
 
-### Repository Explorer
-![Repository Explorer](screenshots/repositories.png)
-
-### Repository Readiness
-![Repository Readiness](screenshots/repository-readiness.png)
-
 ### Developer Comparison
-![Developer Comparison](screenshots/developer-comparison.png)
+Allows users to compare two public GitHub developer profiles and explore their available statistics side by side.
 
-### GitHub Timeline
-![GitHub Timeline](screenshots/github-timeline.png)
+![Developer Comparison](screenshots/developer-comparison.png)
 
 ---
 
-## Key Features
+## Features
 
-### 1. Developer Profile Exploration
+### 1. Developer Profile Analysis
 - Search using a GitHub username or profile URL.
-- View developer profile information.
+- View developer profile information and avatar.
 - Explore followers, following, and public repositories.
-- Access the original GitHub profile.
+- View account details and profile information.
+- Open the original GitHub profile.
 - Save favourite developer profiles.
 
 ### 2. Programming Language Distribution
@@ -47,44 +45,45 @@ It uses the GitHub REST API to retrieve publicly available developer information
 - Browse public repositories.
 - Search repositories by name.
 - Filter by programming language.
-- Filter by minimum stars and recent activity.
-- Sort by stars, forks, last updated date, and repository name.
-- View repository descriptions and available metadata.
+- Filter by minimum stars.
+- Filter repositories based on recent activity.
+- Sort by stars, forks, recently updated date, and repository name.
+- View repository descriptions and available details.
 
 ### 4. Repository Readiness Checklist
-Review useful repository information, including:
-- Repository description.
+Review useful repository information through a checklist:
+- Repository description availability.
 - README availability.
 - License availability.
 - Recent maintenance.
-- Homepage or demo link.
+- Homepage or demo link availability.
 
-View checklist completion progress across reviewed repositories.
+View checklist completion progress for the reviewed repositories.
 
 ### 5. Developer Comparison
-- Compare two public GitHub profiles.
-- View their publicly available statistics.
-- Explore differences through a side-by-side comparison.
+- Compare two public GitHub developer profiles.
+- Explore publicly available profile statistics.
+- View developer information side by side.
 
 ### 6. GitHub Activity Timeline
 - Explore recent public GitHub events.
 - View available developer activity information.
 
 ### 7. Additional Features
-- Saved developer profiles.
-- Search history.
-- Light and dark themes.
-- Print-friendly repository report.
+- Save favourite developers.
+- View search history.
+- Switch between light and dark themes.
+- Print repository reports.
 
 ---
 
 ## Technology Stack
 
-| Technology | Usage |
+| Technology | Purpose |
 |---|---|
 | HTML5 | Webpage structure |
-| CSS3 | Styling and responsive layout |
-| JavaScript (ES6+) | Application logic and interactions |
+| CSS3 | Styling and responsive design |
+| JavaScript (ES6+) | Application logic and interactivity |
 | GitHub REST API | Retrieving public GitHub data |
 | Chart.js | Data visualization |
 | Local Storage | Saving browser-side preferences and data |
@@ -113,10 +112,7 @@ DevScope/
 ├── screenshots/
 │   ├── home.png
 │   ├── developer-overview.png
-│   ├── repositories.png
-│   ├── repository-readiness.png
-│   ├── developer-comparison.png
-│   └── github-timeline.png
+│   └── developer-comparison.png
 │
 ├── index.html
 ├── README.md
@@ -127,11 +123,12 @@ DevScope/
 
 ## Getting Started
 
-Follow these steps to run DevScope locally.
+Follow these steps to run the project locally.
 
 ### Prerequisites
+
 - Visual Studio Code
-- Google Chrome or another modern browser
+- Google Chrome or any modern web browser
 - VS Code Live Server extension
 
 ### Installation
@@ -142,9 +139,9 @@ Follow these steps to run DevScope locally.
 git clone https://github.com/shaheen-19/DevScope.git
 ```
 
-**2. Open the project folder**
+**2. Open the project**
 
-Open the cloned folder in Visual Studio Code.
+Open the cloned project folder in Visual Studio Code.
 
 **3. Launch the application**
 
@@ -154,22 +151,23 @@ Open the cloned folder in Visual Studio Code.
 
 **4. Explore DevScope**
 
-Enter a GitHub username or profile URL and select **Analyze Profile**.
+Enter a GitHub username or profile URL and click **Analyze Profile**.
 
 ---
 
 ## API Integration
 
-DevScope integrates with the GitHub REST API to retrieve publicly available information, including:
+DevScope uses the GitHub REST API to retrieve publicly available information, including:
 
 - Developer profiles.
 - Public repositories.
 - Repository languages.
 - Recent public events.
 
-**API Documentation:** https://docs.github.com/en/rest
+API Documentation:  
+https://docs.github.com/en/rest
 
-**Note:** GitHub applies API rate limits to requests. Available information depends on the public data returned by GitHub.
+**Note:** GitHub API rate limits apply to unauthenticated requests. The information displayed depends on the public data available through GitHub.
 
 ---
 
@@ -177,8 +175,8 @@ DevScope integrates with the GitHub REST API to retrieve publicly available info
 
 - More detailed developer activity insights.
 - Additional repository analysis metrics.
-- Enhanced profile comparison.
-- Further accessibility and usability improvements.
+- Enhanced developer comparison.
+- Further improvements to accessibility and usability.
 
 ---
 
@@ -192,4 +190,4 @@ GitHub: [@shaheen-19](https://github.com/shaheen-19)
 
 ---
 
-*Built as a frontend project to explore GitHub's public developer ecosystem.*
+*Built to explore GitHub developers and understand their public work.*
