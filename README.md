@@ -13,17 +13,16 @@ It integrates the GitHub REST API to retrieve publicly available developer infor
 ### Home Page
 A clean landing page where users can enter a GitHub username or profile URL to start exploring a developer profile.
 
-![DevScope Home](screenshots/home.png)
+![DevScope Home](screenshots/DevScope%20Home.png)
 
 ### Developer Overview
 Displays developer profile information, public statistics, programming language distribution, and account details.
 
-![Developer Overview](screenshots/developer-overview.png)
 
+![Developer Overview](screenshots/Developer%20Overview.png)
 ### Developer Comparison
 Allows users to compare two public GitHub developer profiles and explore their available statistics side by side.
-
-![Developer Comparison](screenshots/developer-comparison.png)
+![Developer Comparison](screenshots/Developer%20Comparison.png)
 
 ---
 
